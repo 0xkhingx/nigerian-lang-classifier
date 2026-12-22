@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 *.pyo
 model.pkl
+model_v2.pkl
+data/external/
 .env
 venv/
 .venv/

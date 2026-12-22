@@ -1,0 +1,275 @@
+{
+  "model": {
+    "news": {
+      "n": 2500,
+      "acc": 0.9604,
+      "macro_f1": 0.9599500578748137,
+      "recall": {
+        "English": 0.98,
+        "Hausa": 0.994,
+        "Igbo": 0.994,
+        "Pidgin": 0.836,
+        "Yoruba": 0.998
+      }
+    },
+    "wiki": {
+      "n": 2500,
+      "acc": 0.9484,
+      "macro_f1": 0.9470398635964793,
+      "recall": {
+        "English": 0.976,
+        "Hausa": 0.992,
+        "Igbo": 0.978,
+        "Pidgin": 0.804,
+        "Yoruba": 0.992
+      }
+    },
+    "tweets": {
+      "n": 500,
+      "acc": 0.768,
+      "macro_f1": 0.8687782805429864,
+      "recall": {
+        "English": 0.768
+      }
+    },
+    "first 1 words": {
+      "n": 5000,
+      "acc": 0.468,
+      "macro_f1": 0.4233226117563996,
+      "recall": {
+        "English": 0.886,
+        "Hausa": 0.714,
+        "Igbo": 0.367,
+        "Pidgin": 0.044,
+        "Yoruba": 0.329
+      }
+    },
+    "first 2 words": {
+      "n": 5000,
+      "acc": 0.6622,
+      "macro_f1": 0.62670246243876,
+      "recall": {
+        "English": 0.881,
+        "Hausa": 0.862,
+        "Igbo": 0.755,
+        "Pidgin": 0.146,
+        "Yoruba": 0.667
+      }
+    },
+    "first 3 words": {
+      "n": 5000,
+      "acc": 0.7436,
+      "macro_f1": 0.7182808838299453,
+      "recall": {
+        "English": 0.904,
+        "Hausa": 0.913,
+        "Igbo": 0.838,
+        "Pidgin": 0.258,
+        "Yoruba": 0.805
+      }
+    },
+    "first 5 words": {
+      "n": 5000,
+      "acc": 0.8436,
+      "macro_f1": 0.8309309971757017,
+      "recall": {
+        "English": 0.944,
+        "Hausa": 0.956,
+        "Igbo": 0.92,
+        "Pidgin": 0.452,
+        "Yoruba": 0.946
+      }
+    },
+    "Yoruba/Igbo, marks stripped": {
+      "n": 2000,
+      "acc": 0.9875,
+      "macro_f1": 0.9922126958246784,
+      "recall": {
+        "Igbo": 0.986,
+        "Yoruba": 0.989
+      }
+    }
+  },
+  "model_v2": {
+    "news": {
+      "n": 2500,
+      "acc": 0.9912,
+      "macro_f1": 0.9912026584860578,
+      "recall": {
+        "English": 0.992,
+        "Hausa": 0.992,
+        "Igbo": 0.996,
+        "Pidgin": 0.978,
+        "Yoruba": 0.998
+      }
+    },
+    "wiki": {
+      "n": 2500,
+      "acc": 0.9708,
+      "macro_f1": 0.9706648796931914,
+      "recall": {
+        "English": 0.956,
+        "Hausa": 0.992,
+        "Igbo": 0.986,
+        "Pidgin": 0.926,
+        "Yoruba": 0.994
+      }
+    },
+    "tweets": {
+      "n": 500,
+      "acc": 0.934,
+      "macro_f1": 0.9658738366080661,
+      "recall": {
+        "English": 0.934
+      }
+    },
+    "first 1 words": {
+      "n": 5000,
+      "acc": 0.6788,
+      "macro_f1": 0.6801332766893937,
+      "recall": {
+        "English": 0.719,
+        "Hausa": 0.758,
+        "Igbo": 0.681,
+        "Pidgin": 0.526,
+        "Yoruba": 0.71
+      }
+    },
+    "first 2 words": {
+      "n": 5000,
+      "acc": 0.8146,
+      "macro_f1": 0.8145791829703602,
+      "recall": {
+        "English": 0.843,
+        "Hausa": 0.875,
+        "Igbo": 0.859,
+        "Pidgin": 0.682,
+        "Yoruba": 0.814
+      }
+    },
+    "first 3 words": {
+      "n": 5000,
+      "acc": 0.8814,
+      "macro_f1": 0.8814235025085694,
+      "recall": {
+        "English": 0.885,
+        "Hausa": 0.905,
+        "Igbo": 0.914,
+        "Pidgin": 0.781,
+        "Yoruba": 0.922
+      }
+    },
+    "first 5 words": {
+      "n": 5000,
+      "acc": 0.933,
+      "macro_f1": 0.933060522119448,
+      "recall": {
+        "English": 0.929,
+        "Hausa": 0.951,
+        "Igbo": 0.953,
+        "Pidgin": 0.866,
+        "Yoruba": 0.966
+      }
+    },
+    "Yoruba/Igbo, marks stripped": {
+      "n": 2000,
+      "acc": 0.9895,
+      "macro_f1": 0.9939718445585528,
+      "recall": {
+        "Igbo": 0.987,
+        "Yoruba": 0.992
+      }
+    }
+  },
+  "glotlid": {
+    "news": {
+      "n": 2500,
+      "acc": 0.8836,
+      "macro_f1": 0.8738367506748288,
+      "recall": {
+        "English": 1.0,
+        "Hausa": 0.994,
+        "Igbo": 0.996,
+        "Pidgin": 0.43,
+        "Yoruba": 0.998
+      }
+    },
+    "wiki": {
+      "n": 2500,
+      "acc": 0.9524,
+      "macro_f1": 0.9520381530505828,
+      "recall": {
+        "English": 1.0,
+        "Hausa": 0.988,
+        "Igbo": 0.984,
+        "Pidgin": 0.796,
+        "Yoruba": 0.994
+      }
+    },
+    "tweets": {
+      "n": 500,
+      "acc": 1.0,
+      "macro_f1": 1.0,
+      "recall": {
+        "English": 1.0
+      }
+    },
+    "first 1 words": {
+      "n": 5000,
+      "acc": 0.6666,
+      "macro_f1": 0.6439989874323748,
+      "recall": {
+        "English": 0.93,
+        "Hausa": 0.796,
+        "Igbo": 0.672,
+        "Pidgin": 0.226,
+        "Yoruba": 0.709
+      }
+    },
+    "first 2 words": {
+      "n": 5000,
+      "acc": 0.7776,
+      "macro_f1": 0.7688484813432703,
+      "recall": {
+        "English": 0.99,
+        "Hausa": 0.856,
+        "Igbo": 0.861,
+        "Pidgin": 0.362,
+        "Yoruba": 0.819
+      }
+    },
+    "first 3 words": {
+      "n": 5000,
+      "acc": 0.8394,
+      "macro_f1": 0.8334048754265717,
+      "recall": {
+        "English": 0.996,
+        "Hausa": 0.901,
+        "Igbo": 0.923,
+        "Pidgin": 0.457,
+        "Yoruba": 0.92
+      }
+    },
+    "first 5 words": {
+      "n": 5000,
+      "acc": 0.8876,
+      "macro_f1": 0.8850440301791537,
+      "recall": {
+        "English": 1.0,
+        "Hausa": 0.957,
+        "Igbo": 0.957,
+        "Pidgin": 0.56,
+        "Yoruba": 0.964
+      }
+    },
+    "Yoruba/Igbo, marks stripped": {
+      "n": 2000,
+      "acc": 0.987,
+      "macro_f1": 0.9924564691786493,
+      "recall": {
+        "Igbo": 0.984,
+        "Yoruba": 0.99
+      }
+    }
+  }
+}

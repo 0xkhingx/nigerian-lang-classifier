@@ -5,7 +5,9 @@ from pathlib import Path
 
 from .pipeline import clean_text, build_pipeline, prepare_data
 
-MODEL_PATH = Path(__file__).parent.parent / "model.pkl"
+_ROOT = Path(__file__).parent.parent
+# v2 (train_v2.py) when it has been trained, else the original model
+MODEL_PATH = _ROOT / "model_v2.pkl" if (_ROOT / "model_v2.pkl").exists() else _ROOT / "model.pkl"
 
 
 class NigerianLangClassifier:
